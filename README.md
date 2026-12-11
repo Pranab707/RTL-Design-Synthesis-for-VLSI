@@ -1,2 +1,3 @@
-# RTL-Design-Synthesis-for-VLSI
-Day 1:- 
+# Configurable Arithmetic Datapath Design and PPA Analysis Using Verilog RTL 
+
+
